@@ -1,0 +1,6 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Cell C",102,27622218828,"WhatsApp Monthly Bundle 1GB",81,1000,2900,1,0,"OK"
+"Cell C",102,27622218828,"WhatsApp 15 Days Bundle 600MB",78,600,2000,1,0,"OK"
+"Cell C",102,27622218828,"WhatsApp Weekly Bundle 500MB",80,500,1500,1,0,"OK"
+"Cell C",102,27622218828,"WhatsApp 3 Days Bundle 300MB",77,300,1000,1,0,"OK"
+"Cell C",102,27622218828,"WhatsApp Daily Bundle 250MB",76,250,500,0,999,"(8030) IN failure"

@@ -1,0 +1,4 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"MTN",101,27000011233,"Daily Bundle 250MB",5,250,1700,1,0,"OK"
+"MTN",101,27000011233,"Daily Bundle 600MB",5,600,2200,1,0,"OK"
+"MTN",101,27000011233,"MTN 3 Days Bundle 500MB",61,500,2900,0,907,"(8009) Invalid amount"

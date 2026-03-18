@@ -1,0 +1,6 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"MTN",101,27633116435,"WhatsApp Daily Bundle 1000MB",76,1000,1000,1,0,"OK"
+"MTN",101,27633116435,"WhatsApp 3 Days Bundle 150MB",77,150,700,1,0,"OK"
+"MTN",101,27633116435,"WhatsApp 3 Days Bundle 1000MB",77,1000,1200,1,0,"OK"
+"MTN",101,27633116435,"WhatsApp Weekly Bundle 300MB",80,300,1200,1,0,"OK"
+"MTN",101,27633116435,"WhatsApp Weekly Bundle 550MB",80,550,1500,0,999,"(8030) IN failure"

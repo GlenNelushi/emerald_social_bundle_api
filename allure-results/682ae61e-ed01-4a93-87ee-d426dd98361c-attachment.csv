@@ -1,0 +1,2 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"MTN",101,27834074433,"Daily Bundle 1.5GB",5,1500,3300,0,999,"(8033) Invalid Voucher Denomination"

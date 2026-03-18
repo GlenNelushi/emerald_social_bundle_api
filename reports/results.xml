@@ -1,0 +1,2277 @@
+<testsuites id="" name="" tests="239" failures="61" skipped="0" errors="0" time="2405.644952">
+<testsuite name="provider-matrix.spec.ts" timestamp="2026-03-17T09:05:31.594Z" hostname="api" tests="239" failures="61" skipped="0" time="2258.693" errors="0">
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily Bundle 200MB (prod:5 qty:200 amt:500)" classname="provider-matrix.spec.ts" time="1.752">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily Bundle 500MB (prod:5 qty:500 amt:1000)" classname="provider-matrix.spec.ts" time="1.773">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily Bundle 3000MB (prod:5 qty:3000 amt:3200)" classname="provider-matrix.spec.ts" time="1.333">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 175MB (prod:6 qty:175 amt:1900)" classname="provider-matrix.spec.ts" time="1.843">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 375MB (prod:6 qty:375 amt:3200)" classname="provider-matrix.spec.ts" time="1.897">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 750MB (prod:6 qty:750 amt:5500)" classname="provider-matrix.spec.ts" time="1.672">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 1.5GB (prod:6 qty:1500 amt:7500)" classname="provider-matrix.spec.ts" time="1.771">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 3GB (prod:6 qty:3000 amt:11000)" classname="provider-matrix.spec.ts" time="1.534">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Weekly Bundle 7.5GB (prod:6 qty:7500 amt:22000)" classname="provider-matrix.spec.ts" time="1.451">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 120MB (prod:62 qty:120 amt:1500)" classname="provider-matrix.spec.ts" time="1.78">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 300MB (prod:62 qty:300 amt:3500)" classname="provider-matrix.spec.ts" time="1.673">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 500MB (prod:62 qty:500 amt:5500)" classname="provider-matrix.spec.ts" time="1.476">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 700MB (prod:62 qty:700 amt:7500)" classname="provider-matrix.spec.ts" time="2.339">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 1.5GB (prod:62 qty:1500 amt:9500)" classname="provider-matrix.spec.ts" time="1.595">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 3GB (prod:62 qty:3000 amt:16500)" classname="provider-matrix.spec.ts" time="1.537">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 6GB (prod:62 qty:6000 amt:27500)" classname="provider-matrix.spec.ts" time="2.019">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 10GB (prod:62 qty:10000 amt:37500)" classname="provider-matrix.spec.ts" time="1.708">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 20GB (prod:62 qty:20000 amt:49900)" classname="provider-matrix.spec.ts" time="1.613">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 60GB (prod:62 qty:60000 amt:69900)" classname="provider-matrix.spec.ts" time="2.33">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Monthly Bundle 120GB (prod:62 qty:120000 amt:89900)" classname="provider-matrix.spec.ts" time="1.619">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.54">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – WhatsApp 3 Days Bundle 150MB (prod:77 qty:150 amt:700)" classname="provider-matrix.spec.ts" time="1.788">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – WhatsApp Weekly Bundle 300MB (prod:80 qty:300 amt:1300)" classname="provider-matrix.spec.ts" time="1.7">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – WhatsApp Weekly Bundle 500MB (prod:80 qty:500 amt:1500)" classname="provider-matrix.spec.ts" time="1.466">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – WhatsApp Monthly Bundle 1.5GB (prod:81 qty:1500 amt:4000)" classname="provider-matrix.spec.ts" time="1.733">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Facebook Weekly Bundle 1GB (prod:65 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="1.797">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Facebook Monthly Bundle 1GB (prod:66 qty:1000 amt:4000)" classname="provider-matrix.spec.ts" time="1.628">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – YouTube Weekly Bundle1GB (prod:87 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="1.933">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – YouTube Monthly Bundle 1GB (prod:88 qty:1000 amt:4000)" classname="provider-matrix.spec.ts" time="1.796">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – TikTok 3 Days Bundle 500MB (prod:72 qty:500 amt:1200)" classname="provider-matrix.spec.ts" time="1.568">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – TikTok Weekly Bundle 1GB (prod:74 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="1.764">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – TikTok Monthly Bundle 1GB (prod:75 qty:1000 amt:4000)" classname="provider-matrix.spec.ts" time="1.698">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – TikTok Monthly Bundle 2GB (prod:75 qty:2000 amt:5000)" classname="provider-matrix.spec.ts" time="1.478">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – TikTok Monthly Bundle 5GB (prod:75 qty:5000 amt:9900)" classname="provider-matrix.spec.ts" time="2.039">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily Vodacom Bundle 60 Minutes (prod:28 qty:60 amt:800)" classname="provider-matrix.spec.ts" time="1.794">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily Vodacom Bundle 500 Minutes (prod:28 qty:500 amt:1000)" classname="provider-matrix.spec.ts" time="1.6">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily All-Net Bundle 60 Minutes (prod:89 qty:60 amt:1200)" classname="provider-matrix.spec.ts" time="2.066">
+</testcase>
+<testcase name="Vodacom (100) – Matrix › Vodacom – Daily All-Net Bundle 500 Minutes (prod:89 qty:500 amt:1500)" classname="provider-matrix.spec.ts" time="1.722">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – MTN 3 Days Bundle 1.5GB (prod:61 qty:1500 amt:4250)" classname="provider-matrix.spec.ts" time="0.35">
+<failure message="provider-matrix.spec.ts:236:7 MTN – MTN 3 Days Bundle 1.5GB (prod:61 qty:1500 amt:4250)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – MTN 3 Days Bundle 1.5GB (prod:61 qty:1500 amt:4250) 
+
+    Error: Expected success for MTN 3 Days Bundle 1.5GB but got 0 (code=907). Server: (8009) Invalid amount
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-61-1500.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>907</int></value></member><member><name>Description</name><value>(8009) Invalid amount</value></member></struct></value></param...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27784553432,"MTN 3 Days Bundle 1.5GB",61,1500,4250,0,907,"(8009) Invalid amount"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily Bundle 1.5GB (prod:5 qty:1500 amt:3300)" classname="provider-matrix.spec.ts" time="0.94">
+<failure message="provider-matrix.spec.ts:236:7 MTN – Daily Bundle 1.5GB (prod:5 qty:1500 amt:3300)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – Daily Bundle 1.5GB (prod:5 qty:1500 amt:3300) 
+
+    Error: Expected success for Daily Bundle 1.5GB but got 0 (code=999). Server: (8033) Invalid Voucher Denomination
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-5-1500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4433-7498-B26A</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27834074433,"Daily Bundle 1.5GB",5,1500,3300,0,999,"(8033) Invalid Voucher Denomination"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily Bundle 250MB (prod:5 qty:250 amt:1700)" classname="provider-matrix.spec.ts" time="1.514">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily Bundle 600MB (prod:5 qty:600 amt:2200)" classname="provider-matrix.spec.ts" time="1.738">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – MTN 3 Days Bundle 500MB (prod:61 qty:500 amt:2900)" classname="provider-matrix.spec.ts" time="0.203">
+<failure message="provider-matrix.spec.ts:236:7 MTN – MTN 3 Days Bundle 500MB (prod:61 qty:500 amt:2900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – MTN 3 Days Bundle 500MB (prod:61 qty:500 amt:2900) 
+
+    Error: Expected success for MTN 3 Days Bundle 500MB but got 0 (code=907). Server: (8009) Invalid amount
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-61-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>907</int></value></member><member><name>Description</name><value>(8009) Invalid amount</value></member></struct></value></param...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27000011233,"Daily Bundle 250MB",5,250,1700,1,0,"OK"
+    "MTN",101,27000011233,"Daily Bundle 600MB",5,600,2200,1,0,"OK"
+    "MTN",101,27000011233,"MTN 3 Days Bundle 500MB",61,500,29...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily Bundle 100MB (prod:5 qty:100 amt:1100)" classname="provider-matrix.spec.ts" time="7.267">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – 3 Hours Bundle 350MB (prod:60 qty:350 amt:1100)" classname="provider-matrix.spec.ts" time="1.74">
+<failure message="provider-matrix.spec.ts:236:7 MTN – 3 Hours Bundle 350MB (prod:60 qty:350 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – 3 Hours Bundle 350MB (prod:60 qty:350 amt:1100) 
+
+    Error: Expected success for 3 Hours Bundle 350MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-60-350.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4433-A7FD-6E43</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27834074433,"Daily Bundle 100MB",5,100,1100,1,0,"OK"
+    "MTN",101,27834074433,"3 Hours Bundle 350MB",60,350,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – 1 Hour Bundle 500MB (prod:60 qty:500 amt:900)" classname="provider-matrix.spec.ts" time="1.333">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – 1 Hour Bundle 150MB (prod:60 qty:150 amt:800)" classname="provider-matrix.spec.ts" time="1.716">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily Bundle 35MB (prod:5 qty:35 amt:600)" classname="provider-matrix.spec.ts" time="1.515">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle  80MB (prod:6 qty:80 amt:1500)" classname="provider-matrix.spec.ts" time="1.403">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle 150MB (prod:6 qty:150 amt:1800)" classname="provider-matrix.spec.ts" time="1.769">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle 250MB (prod:6 qty:250 amt:3000)" classname="provider-matrix.spec.ts" time="1.487">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle 1.2GB (prod:6 qty:1200 amt:6900)" classname="provider-matrix.spec.ts" time="1.295">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle 2.5GB (prod:6 qty:2500 amt:10500)" classname="provider-matrix.spec.ts" time="2.004">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly Bundle 6GB (prod:6 qty:6000 amt:21000)" classname="provider-matrix.spec.ts" time="1.73">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 65MB (prod:62 qty:65 amt:1200)" classname="provider-matrix.spec.ts" time="1.192">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 120MB (prod:62 qty:120 amt:2000)" classname="provider-matrix.spec.ts" time="1.735">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 220MB (prod:62 qty:220 amt:3000)" classname="provider-matrix.spec.ts" time="1.471">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 420MB (prod:62 qty:420 amt:5500)" classname="provider-matrix.spec.ts" time="1.319">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 600MB (prod:62 qty:600 amt:7500)" classname="provider-matrix.spec.ts" time="1.703">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 1GB (prod:62 qty:1000 amt:8000)" classname="provider-matrix.spec.ts" time="1.487">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 1.2GB (prod:62 qty:1200 amt:8900)" classname="provider-matrix.spec.ts" time="1.522">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 1.5GB (prod:62 qty:1500 amt:9900)" classname="provider-matrix.spec.ts" time="1.987">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 2.5GB (prod:62 qty:2500 amt:15500)" classname="provider-matrix.spec.ts" time="1.688">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 3.5GB (prod:62 qty:3500 amt:21500)" classname="provider-matrix.spec.ts" time="1.396">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 5.5GB (prod:62 qty:5500 amt:29900)" classname="provider-matrix.spec.ts" time="1.732">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 7GB (prod:62 qty:7000 amt:36500)" classname="provider-matrix.spec.ts" time="1.44">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 12GB (prod:62 qty:12000 amt:49900)" classname="provider-matrix.spec.ts" time="1.298">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 20GB (prod:62 qty:20000 amt:59900)" classname="provider-matrix.spec.ts" time="1.813">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 40GB (prod:62 qty:40000 amt:72000)" classname="provider-matrix.spec.ts" time="1.661">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly Bundle 60GB (prod:62 qty:60000 amt:80000)" classname="provider-matrix.spec.ts" time="1.215">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 50MB (prod:76 qty:50 amt:300)" classname="provider-matrix.spec.ts" time="2.057">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.678">
+<failure message="provider-matrix.spec.ts:236:7 MTN – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500) 
+
+    Error: Expected success for WhatsApp Daily Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-76-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3432-E3ED-A332</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN ",101,27784553432,"1 Hour Bundle 500MB",60,500,900,1,0,"OK"
+    "MTN",101,27784553432,"1 Hour Bundle 150MB",60,150,800,1,0,"OK"
+    "MTN",101,27784553432,"Daily Bundle 35MB",5,35,600,1,0...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 400MB (prod:76 qty:400 amt:700)" classname="provider-matrix.spec.ts" time="1.242">
+<failure message="provider-matrix.spec.ts:236:7 MTN – WhatsApp Daily Bundle 400MB (prod:76 qty:400 amt:700)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 400MB (prod:76 qty:400 amt:700) 
+
+    Error: Expected success for WhatsApp Daily Bundle 400MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-76-400.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-5434-CAE0-B087</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27733595434,"WhatsApp Daily Bundle 400MB",76,400,700,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Daily Bundle 1000MB (prod:76 qty:1000 amt:1000)" classname="provider-matrix.spec.ts" time="1.812">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp 3 Days Bundle 150MB (prod:77 qty:150 amt:700)" classname="provider-matrix.spec.ts" time="1.537">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp 3 Days Bundle 1000MB (prod:77 qty:1000 amt:1200)" classname="provider-matrix.spec.ts" time="1.726">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Weekly Bundle 300MB (prod:80 qty:300 amt:1200)" classname="provider-matrix.spec.ts" time="1.989">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Weekly Bundle 550MB (prod:80 qty:550 amt:1500)" classname="provider-matrix.spec.ts" time="1.78">
+<failure message="provider-matrix.spec.ts:236:7 MTN – WhatsApp Weekly Bundle 550MB (prod:80 qty:550 amt:1500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – WhatsApp Weekly Bundle 550MB (prod:80 qty:550 amt:1500) 
+
+    Error: Expected success for WhatsApp Weekly Bundle 550MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-80-550.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6435-A3DD-0A00</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27633116435,"WhatsApp Daily Bundle 1000MB",76,1000,1000,1,0,"OK"
+    "MTN",101,27633116435,"WhatsApp 3 Days Bundle 150MB",77,150,700,1,0,"OK"
+    "MTN",101,27633116435,"WhatsApp 3 D...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Weekly Bundle 1000MB (prod:80 qty:1000 amt:2200)" classname="provider-matrix.spec.ts" time="1.7">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp 20 Days 1000MB (prod:79 qty:1000 amt:3300)" classname="provider-matrix.spec.ts" time="1.74">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Monthly Bundle 700MB (prod:81 qty:700 amt:2900)" classname="provider-matrix.spec.ts" time="1.488">
+<failure message="provider-matrix.spec.ts:236:7 MTN – WhatsApp Monthly Bundle 700MB (prod:81 qty:700 amt:2900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › MTN (101) – Matrix › MTN – WhatsApp Monthly Bundle 700MB (prod:81 qty:700 amt:2900) 
+
+    Error: Expected success for WhatsApp Monthly Bundle 700MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-101-81-700.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4433-AF70-6E8E</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-101.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "MTN",101,27834074433,"WhatsApp Weekly Bundle 1000MB",80,1000,2200,1,0,"OK"
+    "MTN",101,27834074433,"WhatsApp 20 Days 1000MB",79,1000,3300,1,0,"OK"
+    "MTN",101,27834074433,"WhatsApp Month...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Monthly Bundle 1.2GB (prod:81 qty:1200 amt:3700)" classname="provider-matrix.spec.ts" time="1.628">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – WhatsApp Monthly Monthly 2GB (prod:81 qty:2000 amt:5500)" classname="provider-matrix.spec.ts" time="1.829">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Facebook Daily Bundle 200MB (prod:63 qty:200 amt:500)" classname="provider-matrix.spec.ts" time="1.654">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Facebook Weekly Bundle 300MB (prod:65 qty:300 amt:1000)" classname="provider-matrix.spec.ts" time="1.495">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Facebook Weekly Bundle 1000MB (prod:65 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="1.703">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Facebook Weekly Bundle 2000MB (prod:65 qty:2000 amt:3000)" classname="provider-matrix.spec.ts" time="2.188">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Facebook Monthly Bundle 1000MB (prod:66 qty:1000 amt:4000)" classname="provider-matrix.spec.ts" time="1.506">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – TikTok Weekly Bundle 1000MB (prod:74 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="2.496">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – TikTok Weekly Bundle 2000MB (prod:74 qty:2000 amt:3000)" classname="provider-matrix.spec.ts" time="1.711">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily All-Net Bundle  30 Minutes (prod:28 qty:30 amt:1000)" classname="provider-matrix.spec.ts" time="1.561">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily All-Net Bundle  60 Minutes (prod:28 qty:60 amt:1200)" classname="provider-matrix.spec.ts" time="1.983">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Daily All-Net Bundle  120 Minutes (prod:28 qty:120 amt:2000)" classname="provider-matrix.spec.ts" time="1.499">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Weekly All-Net Bundle  600 Minutes (prod:28 qty:600 amt:15000)" classname="provider-matrix.spec.ts" time="1.376">
+</testcase>
+<testcase name="MTN (101) – Matrix › MTN – Monthly All-Net Bundle  900 Minutes (prod:28 qty:900 amt:25000)" classname="provider-matrix.spec.ts" time="1.657">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 25 SMS (prod:1 qty:25 amt:750)" classname="provider-matrix.spec.ts" time="1.365">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 50 SMS (prod:1 qty:50 amt:1500)" classname="provider-matrix.spec.ts" time="1.141">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 200 SMS (prod:1 qty:200 amt:4500)" classname="provider-matrix.spec.ts" time="1.458">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 200 SMS (prod:1 qty:300 amt:6500)" classname="provider-matrix.spec.ts" time="1.417">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 500 SMS (prod:1 qty:500 amt:10500)" classname="provider-matrix.spec.ts" time="1.158">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 30MB (prod:5 qty:30 amt:500)" classname="provider-matrix.spec.ts" time="1.682">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 80MB (prod:5 qty:80 amt:1000)" classname="provider-matrix.spec.ts" time="1.55">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 120MB (prod:5 qty:120 amt:1500)" classname="provider-matrix.spec.ts" time="1.185">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 150MB (prod:5 qty:150 amt:1500)" classname="provider-matrix.spec.ts" time="1.534">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 300MB (prod:5 qty:300 amt:1700)" classname="provider-matrix.spec.ts" time="1.144">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 600MB (prod:5 qty:600 amt:1900)" classname="provider-matrix.spec.ts" time="1.117">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 1GB (prod:5 qty:1000 amt:2500)" classname="provider-matrix.spec.ts" time="1.516">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Daily Bundle 2GB (prod:5 qty:2000 amt:3500)" classname="provider-matrix.spec.ts" time="1.363">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Weekly Bundle 150MB (prod:6 qty:150 amt:1900)" classname="provider-matrix.spec.ts" time="1.323">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Weekly Bundle 250MB (prod:6 qty:250 amt:2900)" classname="provider-matrix.spec.ts" time="1.73">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Weekly Bundle 500MB (prod:6 qty:500 amt:4900)" classname="provider-matrix.spec.ts" time="1.431">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Weekly Bundle 1GB (prod:6 qty:1000 amt:5900)" classname="provider-matrix.spec.ts" time="1.369">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Weekly Bundle 1GB (prod:6 qty:1000 amt:5900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Weekly Bundle 1GB (prod:6 qty:1000 amt:5900) 
+
+    Error: Expected success for Weekly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-6-1000.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-A8D4-E071</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"Monthly Bundle 25 SMS",1,25,750,1,0,"OK"
+    "Cell C",102,27643436178,"Monthly Bundle 50 SMS",1,50,1500,1,0,"OK"
+    "Cell C",102,27643436178,"Monthly Bundle 200 SMS...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Weekly Bundle 2GB (prod:6 qty:2000 amt:9900)" classname="provider-matrix.spec.ts" time="1.556">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 100MB (prod:62 qty:100 amt:1900)" classname="provider-matrix.spec.ts" time="1.594">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 150MB (prod:62 qty:150 amt:2900)" classname="provider-matrix.spec.ts" time="1.141">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 250MB (prod:62 qty:250 amt:3500)" classname="provider-matrix.spec.ts" time="1.424">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 350MB (prod:62 qty:350 amt:4900)" classname="provider-matrix.spec.ts" time="1.365">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 600MB (prod:62 qty:600 amt:6900)" classname="provider-matrix.spec.ts" time="1.102">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 1GB (prod:62 qty:1000 amt:8500)" classname="provider-matrix.spec.ts" time="1.525">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 1.5GB (prod:62 qty:1500 amt:9900)" classname="provider-matrix.spec.ts" time="1.464">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 2GB (prod:62 qty:2000 amt:14900)" classname="provider-matrix.spec.ts" time="1.146">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 3GB (prod:62 qty:3000 amt:19900)" classname="provider-matrix.spec.ts" time="1.972">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 4GB (prod:62 qty:4000 amt:24900)" classname="provider-matrix.spec.ts" time="1.59">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 6GB (prod:62 qty:6000 amt:29900)" classname="provider-matrix.spec.ts" time="1.374">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 10GB (prod:62 qty:10000 amt:46900)" classname="provider-matrix.spec.ts" time="1.415">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Monthly Bundle 40GB (prod:62 qty:40000 amt:48900)" classname="provider-matrix.spec.ts" time="1.719">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Monthly Bundle 40GB (prod:62 qty:40000 amt:48900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Monthly Bundle 40GB (prod:62 qty:40000 amt:48900) 
+
+    Error: Expected success for Monthly Bundle 40GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-62-40000.xml (text/xml) ────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-0991-EE5B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"Weekly Bundle 2GB",6,2000,9900,1,0,"OK"
+    "Cell C",102,27643436178,"Monthly Bundle 100MB",62,100,1900,1,0,"OK"
+    "Cell C",102,27643436178,"Monthly Bundle 150MB",...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 10GB (prod:7 qty:10 amt:59900)" classname="provider-matrix.spec.ts" time="1.98">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 10GB (prod:7 qty:10 amt:59900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 10GB (prod:7 qty:10 amt:59900) 
+
+    Error: Expected success for Yearly Bundle 10GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-10.xml (text/xml) ────────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-4A6A-1970</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Yearly Bundle 10GB",7,10,59900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 20GB (prod:7 qty:20 amt:79900)" classname="provider-matrix.spec.ts" time="1.696">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 20GB (prod:7 qty:20 amt:79900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 20GB (prod:7 qty:20 amt:79900) 
+
+    Error: Expected success for Yearly Bundle 20GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-20.xml (text/xml) ────────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-1958-268F</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"Yearly Bundle 20GB",7,20,79900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 30GB (prod:7 qty:30 amt:89900)" classname="provider-matrix.spec.ts" time="2.193">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 30GB (prod:7 qty:30 amt:89900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 30GB (prod:7 qty:30 amt:89900) 
+
+    Error: Expected success for Yearly Bundle 30GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-30.xml (text/xml) ────────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-C131-91BF</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Yearly Bundle 30GB",7,30,89900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 50GB (prod:7 qty:50 amt:109900)" classname="provider-matrix.spec.ts" time="2.252">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 50GB (prod:7 qty:50 amt:109900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 50GB (prod:7 qty:50 amt:109900) 
+
+    Error: Expected success for Yearly Bundle 50GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-50.xml (text/xml) ────────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-FF8E-2DF0</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Yearly Bundle 50GB",7,50,109900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 100GB (prod:7 qty:100 amt:159900)" classname="provider-matrix.spec.ts" time="1.584">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 100GB (prod:7 qty:100 amt:159900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 100GB (prod:7 qty:100 amt:159900) 
+
+    Error: Expected success for Yearly Bundle 100GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-100.xml (text/xml) ───────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-DC59-42ED</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"Yearly Bundle 100GB",7,100,159900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Yearly Bundle 200GB (prod:7 qty:200 amt:199900)" classname="provider-matrix.spec.ts" time="2.124">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Yearly Bundle 200GB (prod:7 qty:200 amt:199900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Yearly Bundle 200GB (prod:7 qty:200 amt:199900) 
+
+    Error: Expected success for Yearly Bundle 200GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-7-200.xml (text/xml) ───────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-8CE9-ACB8</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Yearly Bundle 200GB",7,200,199900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – WhatsApp Monthly Bundle 1GB (prod:81 qty:1000 amt:2900)" classname="provider-matrix.spec.ts" time="1.435">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – WhatsApp 15 Days Bundle 600MB (prod:78 qty:600 amt:2000)" classname="provider-matrix.spec.ts" time="1.422">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – WhatsApp Weekly Bundle 500MB (prod:80 qty:500 amt:1500)" classname="provider-matrix.spec.ts" time="1.455">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – WhatsApp 3 Days Bundle 300MB (prod:77 qty:300 amt:1000)" classname="provider-matrix.spec.ts" time="1.391">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.519">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – WhatsApp Daily Bundle 250MB (prod:76 qty:250 amt:500) 
+
+    Error: Expected success for WhatsApp Daily Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-76-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-643A-86B0</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"WhatsApp Monthly Bundle 1GB",81,1000,2900,1,0,"OK"
+    "Cell C",102,27622218828,"WhatsApp 15 Days Bundle 600MB",78,600,2000,1,0,"OK"
+    "Cell C",102,27622218828,"Wh...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Daily Bundle 250MB (prod:63 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.55">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Daily Bundle 500MB (prod:63 qty:500 amt:900)" classname="provider-matrix.spec.ts" time="1.603">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Weekly Bundle 100MB (prod:65 qty:100 amt:500)" classname="provider-matrix.spec.ts" time="1.538">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Weekly Bundle 250MB (prod:65 qty:350 amt:1000)" classname="provider-matrix.spec.ts" time="1.669">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Weekly Bundle 1GB (prod:65 qty:1000 amt:1900)" classname="provider-matrix.spec.ts" time="1.302">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Monthly Bundle 500MB (prod:66 qty:500 amt:1900)" classname="provider-matrix.spec.ts" time="1.574">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Monthly Bundle 1GB (prod:66 qty:1000 amt:2900)" classname="provider-matrix.spec.ts" time="1.271">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Facebook Monthly Bundle 2.5GB (prod:66 qty:2500 amt:4900)" classname="provider-matrix.spec.ts" time="1.518">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Daily Bundle 250MB (prod:85 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.366">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Daily Bundle 250MB (prod:85 qty:250 amt:500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Daily Bundle 250MB (prod:85 qty:250 amt:500) 
+
+    Error: Expected success for YouTube Daily Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-85-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-B937-BF75</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"Facebook Daily Bundle 250MB",63,250,500,1,0,"OK"
+    "Cell C",102,27622218828,"Facebook Daily Bundle 500MB",63,500,900,1,0,"OK"
+    "Cell C",102,27622218828,"Faceboo...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Daily Bundle 500MB (prod:85 qty:500 amt:900)" classname="provider-matrix.spec.ts" time="1.292">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Daily Bundle 500MB (prod:85 qty:500 amt:900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Daily Bundle 500MB (prod:85 qty:500 amt:900) 
+
+    Error: Expected success for YouTube Daily Bundle 500MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-85-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-26D9-CA02</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"YouTube Daily Bundle 500MB",85,500,900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 100MB (prod:87 qty:100 amt:500)" classname="provider-matrix.spec.ts" time="1.46">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Weekly Bundle 100MB (prod:87 qty:100 amt:500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 100MB (prod:87 qty:100 amt:500) 
+
+    Error: Expected success for YouTube Weekly Bundle 100MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-87-100.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-FC6D-F360</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"YouTube Weekly Bundle 100MB",87,100,500,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 350MB (prod:87 qty:350 amt:1000)" classname="provider-matrix.spec.ts" time="1.285">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Weekly Bundle 350MB (prod:87 qty:350 amt:1000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 350MB (prod:87 qty:350 amt:1000) 
+
+    Error: Expected success for YouTube Weekly Bundle 350MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-87-350.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-F631-0454</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"YouTube Weekly Bundle 350MB",87,350,1000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 1GB (prod:87 qty:1000 amt:1900)" classname="provider-matrix.spec.ts" time="1.438">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Weekly Bundle 1GB (prod:87 qty:1000 amt:1900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Weekly Bundle 1GB (prod:87 qty:1000 amt:1900) 
+
+    Error: Expected success for YouTube Weekly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-87-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-6AD2-AA7E</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"YouTube Weekly Bundle 1GB",87,1000,1900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 500GB (prod:88 qty:500 amt:1900)" classname="provider-matrix.spec.ts" time="1.682">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Monthly Bundle 500GB (prod:88 qty:500 amt:1900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 500GB (prod:88 qty:500 amt:1900) 
+
+    Error: Expected success for YouTube Monthly Bundle 500GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-88-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-ED07-0EEC</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"YouTube Monthly Bundle 500GB",88,500,1900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 1GB (prod:88 qty:1000 amt:2900)" classname="provider-matrix.spec.ts" time="1.519">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Monthly Bundle 1GB (prod:88 qty:1000 amt:2900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 1GB (prod:88 qty:1000 amt:2900) 
+
+    Error: Expected success for YouTube Monthly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-88-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-2C7B-42C4</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"YouTube Monthly Bundle 1GB",88,1000,2900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 2.5GB (prod:88 qty:2500 amt:4900)" classname="provider-matrix.spec.ts" time="1.668">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – YouTube Monthly Bundle 2.5GB (prod:88 qty:2500 amt:4900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – YouTube Monthly Bundle 2.5GB (prod:88 qty:2500 amt:4900) 
+
+    Error: Expected success for YouTube Monthly Bundle 2.5GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-88-2500.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-98D2-9A6B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"YouTube Monthly Bundle 2.5GB",88,2500,4900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Daily Bundle 250MB (prod:71 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.508">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Daily Bundle  500MB (prod:71 qty:500 amt:900)" classname="provider-matrix.spec.ts" time="1.423">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Weekly Bundle 100MB (prod:74 qty:100 amt:500)" classname="provider-matrix.spec.ts" time="1.626">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Weekly Bundle 350MB (prod:74 qty:350 amt:1000)" classname="provider-matrix.spec.ts" time="1.401">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Weekly Bundle 1GB (prod:74 qty:1000 amt:1900)" classname="provider-matrix.spec.ts" time="0.988">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Monthly Bundle 500GB (prod:75 qty:500 amt:1900)" classname="provider-matrix.spec.ts" time="1.405">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Monthly Bundle 1GB (prod:75 qty:1000 amt:2900)" classname="provider-matrix.spec.ts" time="1.485">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – TikTok Monthly Bundle 2.5GB (prod:75 qty:2500 amt:4900)" classname="provider-matrix.spec.ts" time="1.346">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Daily Bundle 250MB (prod:67 qty:250 amt:500)" classname="provider-matrix.spec.ts" time="1.237">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Daily Bundle 500MB (prod:67 qty:500 amt:900)" classname="provider-matrix.spec.ts" time="1.521">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Weekly Bundle 100MB (prod:69 qty:100 amt:500)" classname="provider-matrix.spec.ts" time="1.339">
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Weekly Bundle 350MB (prod:69 qty:350 amt:1000)" classname="provider-matrix.spec.ts" time="1.317">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Instagram Weekly Bundle 350MB (prod:69 qty:350 amt:1000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Instagram Weekly Bundle 350MB (prod:69 qty:350 amt:1000) 
+
+    Error: Expected success for Instagram Weekly Bundle 350MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-69-350.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-A82A-160C</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"TikTok Daily Bundle 250MB",71,250,500,1,0,"OK"
+    "Cell C",102,27643436178,"TikTok Daily Bundle  500MB",71,500,900,1,0,"OK"
+    "Cell C",102,27643436178,"TikTok Wee...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Weekly Bundle 1GB (prod:69 qty:1000 amt:1900)" classname="provider-matrix.spec.ts" time="2.335">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Instagram Weekly Bundle 1GB (prod:69 qty:1000 amt:1900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Instagram Weekly Bundle 1GB (prod:69 qty:1000 amt:1900) 
+
+    Error: Expected success for Instagram Weekly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-69-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-D728-6B25</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Instagram Weekly Bundle 1GB",69,1000,1900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 500GB (prod:70 qty:500 amt:1900)" classname="provider-matrix.spec.ts" time="1.642">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Instagram Monthly Bundle 500GB (prod:70 qty:500 amt:1900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 500GB (prod:70 qty:500 amt:1900) 
+
+    Error: Expected success for Instagram Monthly Bundle 500GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-70-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-8828-02B3-C3BD</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622218828,"Instagram Monthly Bundle 500GB",70,500,1900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 1GB (prod:70 qty:1000 amt:2900)" classname="provider-matrix.spec.ts" time="2.596">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Instagram Monthly Bundle 1GB (prod:70 qty:1000 amt:2900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 1GB (prod:70 qty:1000 amt:2900) 
+
+    Error: Expected success for Instagram Monthly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-70-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6488-875A-004E</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27622216488,"Instagram Monthly Bundle 1GB",70,1000,2900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 2.5GB (prod:70 qty:2500 amt:4900)" classname="provider-matrix.spec.ts" time="1.438">
+<failure message="provider-matrix.spec.ts:236:7 Cell C – Instagram Monthly Bundle 2.5GB (prod:70 qty:2500 amt:4900)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Cell C (102) – Matrix › Cell C – Instagram Monthly Bundle 2.5GB (prod:70 qty:2500 amt:4900) 
+
+    Error: Expected success for Instagram Monthly Bundle 2.5GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-102-70-2500.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-6178-1359-D47B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-102.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Cell C",102,27643436178,"Instagram Monthly Bundle 2.5GB",70,2500,4900,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 30MB (prod:5 qty:30 amt:550)" classname="provider-matrix.spec.ts" time="1.953">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 150MB (prod:5 qty:150 amt:1200)" classname="provider-matrix.spec.ts" time="1.474">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 300MB (prod:5 qty:300 amt:2100)" classname="provider-matrix.spec.ts" time="1.933">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 2GB (prod:5 qty:2000 amt:5200)" classname="provider-matrix.spec.ts" time="1.571">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 500MB (prod:5 qty:500 amt:1600)" classname="provider-matrix.spec.ts" time="1.574">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Bundle 1GB (prod:5 qty:1000 amt:3100)" classname="provider-matrix.spec.ts" time="1.6">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 50MB (prod:6 qty:50 amt:600)" classname="provider-matrix.spec.ts" time="1.774">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 100MB (prod:6 qty:100 amt:1600)" classname="provider-matrix.spec.ts" time="1.506">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 250MB (prod:6 qty:250 amt:3200)" classname="provider-matrix.spec.ts" time="1.747">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 500MB (prod:6 qty:500 amt:5300)" classname="provider-matrix.spec.ts" time="1.548">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 1GB (prod:6 qty:1000 amt:7900)" classname="provider-matrix.spec.ts" time="1.717">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Bundle 2GB (prod:6 qty:2000 amt:10500)" classname="provider-matrix.spec.ts" time="1.619">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 25MB (prod:10 qty:25 amt:300)" classname="provider-matrix.spec.ts" time="1.674">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 50MB (prod:10 qty:50 amt:400)" classname="provider-matrix.spec.ts" time="1.794">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 75MB (prod:10 qty:75 amt:500)" classname="provider-matrix.spec.ts" time="1.513">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 100MB (prod:10 qty:100 amt:600)" classname="provider-matrix.spec.ts" time="1.805">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 250MB (prod:10 qty:250 amt:1200)" classname="provider-matrix.spec.ts" time="1.555">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Daily Social Bundle 500MB (prod:10 qty:500 amt:1700)" classname="provider-matrix.spec.ts" time="1.705">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 75MB (prod:90 qty:75 amt:600)" classname="provider-matrix.spec.ts" time="61.741">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 75MB (prod:90 qty:75 amt:600)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 75MB (prod:90 qty:75 amt:600) 
+
+    Error: Expected success for Weekly Social Bundle 75MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-75.xml (text/xml) ───────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3988-7BAA-15AB</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983988,"Daily Bundle 30MB",5,30,550,1,0,"OK"
+    "Telkom",103,27692983988,"Daily Bundle 150MB",5,150,1200,1,0,"OK"
+    "Telkom",103,27692983988,"Daily Bundle 300MB",5,300,21...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 100MB (prod:90 qty:100 amt:1000)" classname="provider-matrix.spec.ts" time="62.056">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 100MB (prod:90 qty:100 amt:1000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 100MB (prod:90 qty:100 amt:1000) 
+
+    Error: Expected success for Weekly Social Bundle 100MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-100.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-7A69-D04C</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"Weekly Social Bundle 100MB",90,100,1000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 250MB (prod:90 qty:250 amt:1100)" classname="provider-matrix.spec.ts" time="61.34">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 250MB (prod:90 qty:250 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 250MB (prod:90 qty:250 amt:1100) 
+
+    Error: Expected success for Weekly Social Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4238-9666-99A9</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984238,"Weekly Social Bundle 250MB",90,250,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 500MB (prod:90 qty:500 amt:2000)" classname="provider-matrix.spec.ts" time="61.794">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 500MB (prod:90 qty:500 amt:2000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 500MB (prod:90 qty:500 amt:2000) 
+
+    Error: Expected success for Weekly Social Bundle 500MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-CEC0-E7D8</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"Weekly Social Bundle 500MB",90,500,2000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 1GB (prod:90 qty:1000 amt:3700)" classname="provider-matrix.spec.ts" time="61.801">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 1GB (prod:90 qty:1000 amt:3700)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 1GB (prod:90 qty:1000 amt:3700) 
+
+    Error: Expected success for Weekly Social Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-391A-FA88</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"Weekly Social Bundle 1GB",90,1000,3700,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Weekly Social Bundle 2GB (prod:90 qty:2000 amt:6300)" classname="provider-matrix.spec.ts" time="61.233">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Weekly Social Bundle 2GB (prod:90 qty:2000 amt:6300)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Weekly Social Bundle 2GB (prod:90 qty:2000 amt:6300) 
+
+    Error: Expected success for Weekly Social Bundle 2GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-90-2000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-AF7F-202B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"Weekly Social Bundle 2GB",90,2000,6300,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 100MB (prod:91 qty:100 amt:1100)" classname="provider-matrix.spec.ts" time="61.924">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 100MB (prod:91 qty:100 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 100MB (prod:91 qty:100 amt:1100) 
+
+    Error: Expected success for Monthly Social Bundle 100MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-100.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-BF3F-C702</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"Monthly Social Bundle 100MB",91,100,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 250MB (prod:91 qty:250 amt:1700)" classname="provider-matrix.spec.ts" time="61.35">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 250MB (prod:91 qty:250 amt:1700)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 250MB (prod:91 qty:250 amt:1700) 
+
+    Error: Expected success for Monthly Social Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4238-01F6-7F97</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984238,"Monthly Social Bundle 250MB",91,250,1700,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 500MB (prod:91 qty:500 amt:3000)" classname="provider-matrix.spec.ts" time="61.78">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 500MB (prod:91 qty:500 amt:3000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 500MB (prod:91 qty:500 amt:3000) 
+
+    Error: Expected success for Monthly Social Bundle 500MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-6F1D-9ED3</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"Monthly Social Bundle 500MB",91,500,3000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 1GB (prod:91 qty:1000 amt:4200)" classname="provider-matrix.spec.ts" time="61.842">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 1GB (prod:91 qty:1000 amt:4200)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 1GB (prod:91 qty:1000 amt:4200) 
+
+    Error: Expected success for Monthly Social Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-C1C5-2A95</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"Monthly Social Bundle 1GB",91,1000,4200,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 2GB (prod:91 qty:2000 amt:7400)" classname="provider-matrix.spec.ts" time="61.609">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 2GB (prod:91 qty:2000 amt:7400)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 2GB (prod:91 qty:2000 amt:7400) 
+
+    Error: Expected success for Monthly Social Bundle 2GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-2000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-32FA-56D5</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"Monthly Social Bundle 2GB",91,2000,7400,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Social Bundle 3GB (prod:91 qty:3000 amt:10500)" classname="provider-matrix.spec.ts" time="61.895">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Monthly Social Bundle 3GB (prod:91 qty:3000 amt:10500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Monthly Social Bundle 3GB (prod:91 qty:3000 amt:10500) 
+
+    Error: Expected success for Monthly Social Bundle 3GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-91-3000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-1601-77AF</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"Monthly Social Bundle 3GB",91,3000,10500,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe Weekly Bundle 200MB (prod:27 qty:200 amt:2000)" classname="provider-matrix.spec.ts" time="2.364">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 14 Days Bundle 300MB (prod:27 qty:300 amt:3100)" classname="provider-matrix.spec.ts" time="1.797">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 14 Days Bundle 600MB (prod:27 qty:600 amt:4100)" classname="provider-matrix.spec.ts" time="1.764">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 61 Days Bundle 1200MB (prod:27 qty:1200 amt:10500)" classname="provider-matrix.spec.ts" time="1.806">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe  61 Days Bundle 1800MB (prod:27 qty:1800 amt:14600)" classname="provider-matrix.spec.ts" time="1.826">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe  61 Days Bundle 3500MB (prod:27 qty:3500 amt:20000)" classname="provider-matrix.spec.ts" time="1.75">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 61 Days Bundle 6500MB (prod:27 qty:6500 amt:30500)" classname="provider-matrix.spec.ts" time="1.929">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 61 Days Bundle 11500MB (prod:27 qty:11500 amt:41000)" classname="provider-matrix.spec.ts" time="1.896">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – FreeMe 61 Days Bundle 28000MB (prod:27 qty:28000 amt:72500)" classname="provider-matrix.spec.ts" time="1.775">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – All-Net Voice Bundle 10 minutes (prod:28 qty:10 amt:500)" classname="provider-matrix.spec.ts" time="1.949">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – All-Net Voice Bundle 20 minutes (prod:28 qty:20 amt:900)" classname="provider-matrix.spec.ts" time="1.755">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – StreamingDaily Bundle 100MB (prod:52 qty:100 amt:800)" classname="provider-matrix.spec.ts" time="1.756">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – StreamingDaily Bundle  500MB (prod:52 qty:500 amt:2100)" classname="provider-matrix.spec.ts" time="1.781">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 1GB (prod:93 qty:1000 amt:4200)" classname="provider-matrix.spec.ts" time="61.899">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Streaming Monthly Bundle 1GB (prod:93 qty:1000 amt:4200)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 1GB (prod:93 qty:1000 amt:4200) 
+
+    Error: Expected success for Streaming Monthly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-93-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-D84B-6F04</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"FreeMe Weekly Bundle 200MB",27,200,2000,1,0,"OK"
+    "Telkom",103,27652982590,"FreeMe 14 Days Bundle 300MB",27,300,3100,1,0,"OK"
+    "Telkom",103,27652982590,"FreeMe...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – StreamingDaily Bundle Data 2GB (prod:52 qty:2000 amt:5300)" classname="provider-matrix.spec.ts" time="2.076">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – StreamingWeekly Bundle 3GB (prod:92 qty:3000 amt:10500)" classname="provider-matrix.spec.ts" time="61.773">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – StreamingWeekly Bundle 3GB (prod:92 qty:3000 amt:10500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – StreamingWeekly Bundle 3GB (prod:92 qty:3000 amt:10500) 
+
+    Error: Expected success for StreamingWeekly Bundle 3GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-92-3000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-60FF-D0BE</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"StreamingDaily Bundle Data 2GB",52,2000,5300,1,0,"OK"
+    "Telkom",103,27692983907,"StreamingWeekly Bundle 3GB",92,3000,10500,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – StreamingWeekly Bundle 5GB (prod:92 qty:5000 amt:15800)" classname="provider-matrix.spec.ts" time="61.619">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – StreamingWeekly Bundle 5GB (prod:92 qty:5000 amt:15800)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – StreamingWeekly Bundle 5GB (prod:92 qty:5000 amt:15800) 
+
+    Error: Expected success for StreamingWeekly Bundle 5GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-92-5000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-A603-D02B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"StreamingWeekly Bundle 5GB",92,5000,15800,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 5GB (prod:93 qty:5000 amt:21000)" classname="provider-matrix.spec.ts" time="61.696">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Streaming Monthly Bundle 5GB (prod:93 qty:5000 amt:21000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 5GB (prod:93 qty:5000 amt:21000) 
+
+    Error: Expected success for Streaming Monthly Bundle 5GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-93-5000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3988-C4D3-5D03</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983988,"Streaming Monthly Bundle 5GB",93,5000,21000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 10GB (prod:93 qty:10000 amt:29400)" classname="provider-matrix.spec.ts" time="62.341">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Streaming Monthly Bundle 10GB (prod:93 qty:10000 amt:29400)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 10GB (prod:93 qty:10000 amt:29400) 
+
+    Error: Expected success for Streaming Monthly Bundle 10GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-93-10000.xml (text/xml) ────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-C852-E401</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"Streaming Monthly Bundle 10GB",93,10000,29400,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 25GB (prod:93 qty:25000 amt:36800)" classname="provider-matrix.spec.ts" time="62.049">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – Streaming Monthly Bundle 25GB (prod:93 qty:25000 amt:36800)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – Streaming Monthly Bundle 25GB (prod:93 qty:25000 amt:36800) 
+
+    Error: Expected success for Streaming Monthly Bundle 25GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-93-25000.xml (text/xml) ────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3988-3AAB-CF12</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983988,"Streaming Monthly Bundle 25GB",93,25000,36800,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Daily Bundle 150MB (prod:71 qty:150 amt:600)" classname="provider-matrix.spec.ts" time="61.803">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Daily Bundle 150MB (prod:71 qty:150 amt:600)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Daily Bundle 150MB (prod:71 qty:150 amt:600) 
+
+    Error: Expected success for TikTok Daily Bundle 150MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-71-150.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-752A-056B</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"TikTok Daily Bundle 150MB",71,150,600,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Daily Bundle 300MB (prod:71 qty:300 amt:1100)" classname="provider-matrix.spec.ts" time="62.232">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Daily Bundle 300MB (prod:71 qty:300 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Daily Bundle 300MB (prod:71 qty:300 amt:1100) 
+
+    Error: Expected success for TikTok Daily Bundle 300MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-71-300.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-256B-DB46</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"TikTok Daily Bundle 300MB",71,300,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Weekly Bundle 300MB (prod:74 qty:300 amt:1500)" classname="provider-matrix.spec.ts" time="61.74">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Weekly Bundle 300MB (prod:74 qty:300 amt:1500)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Weekly Bundle 300MB (prod:74 qty:300 amt:1500) 
+
+    Error: Expected success for TikTok Weekly Bundle 300MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-74-300.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-C382-67CB</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"TikTok Weekly Bundle 300MB",74,300,1500,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Weekly Bundle 600MB (prod:74 qty:600 amt:2200)" classname="provider-matrix.spec.ts" time="61.912">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Weekly Bundle 600MB (prod:74 qty:600 amt:2200)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Weekly Bundle 600MB (prod:74 qty:600 amt:2200) 
+
+    Error: Expected success for TikTok Weekly Bundle 600MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-74-600.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3988-63A6-6C24</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983988,"TikTok Weekly Bundle 600MB",74,600,2200,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Weekend Bundle 250MB (prod:73 qty:250 amt:1100)" classname="provider-matrix.spec.ts" time="62.15">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Weekend Bundle 250MB (prod:73 qty:250 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Weekend Bundle 250MB (prod:73 qty:250 amt:1100) 
+
+    Error: Expected success for TikTok Weekend Bundle 250MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-73-250.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3988-DB89-2B63</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983988,"TikTok Weekend Bundle 250MB",73,250,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Weekend Bundle 500MB (prod:73 qty:500 amt:1600)" classname="provider-matrix.spec.ts" time="61.895">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Weekend Bundle 500MB (prod:73 qty:500 amt:1600)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Weekend Bundle 500MB (prod:73 qty:500 amt:1600) 
+
+    Error: Expected success for TikTok Weekend Bundle 500MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-73-500.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-62B8-7E21</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"TikTok Weekend Bundle 500MB",73,500,1600,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – TikTok Monthly Bundle 1GB (prod:75 qty:1000 amt:3700)" classname="provider-matrix.spec.ts" time="61.941">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – TikTok Monthly Bundle 1GB (prod:75 qty:1000 amt:3700)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – TikTok Monthly Bundle 1GB (prod:75 qty:1000 amt:3700) 
+
+    Error: Expected success for TikTok Monthly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-75-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4238-B3A9-B8ED</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984238,"TikTok Monthly Bundle 1GB",75,1000,3700,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 1000 SMS (prod:1 qty:1000 amt:23900)" classname="provider-matrix.spec.ts" time="2.334">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 1500 SMS (prod:1 qty:1500 amt:33900)" classname="provider-matrix.spec.ts" time="1.868">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 50 SMS (prod:1 qty:50 amt:2500)" classname="provider-matrix.spec.ts" time="1.943">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 2000 SMS (prod:1 qty:2000 amt:44900)" classname="provider-matrix.spec.ts" time="1.756">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 200 SMS (prod:1 qty:200 amt:5700)" classname="provider-matrix.spec.ts" time="1.942">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 500 SMS (prod:1 qty:500 amt:12500)" classname="provider-matrix.spec.ts" time="1.824">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – Monthly Bundle 100 SMS (prod:1 qty:100 amt:4000)" classname="provider-matrix.spec.ts" time="1.715">
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp Daily Bundle 150MB (prod:76 qty:150 amt:600)" classname="provider-matrix.spec.ts" time="61.727">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp Daily Bundle 150MB (prod:76 qty:150 amt:600)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp Daily Bundle 150MB (prod:76 qty:150 amt:600) 
+
+    Error: Expected success for WhatsApp Daily Bundle 150MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-76-150.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-EEA4-4B69</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"Monthly Bundle 1000 SMS",1,1000,23900,1,0,"OK"
+    "Telkom",103,27692984310,"Monthly Bundle 1500 SMS",1,1500,33900,1,0,"OK"
+    "Telkom",103,27692984310,"Monthly Bun...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp Daily Bundle 300MB (prod:76 qty:300 amt:1100)" classname="provider-matrix.spec.ts" time="61.665">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp Daily Bundle 300MB (prod:76 qty:300 amt:1100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp Daily Bundle 300MB (prod:76 qty:300 amt:1100) 
+
+    Error: Expected success for WhatsApp Daily Bundle 300MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-76-300.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-02D8-DAA4</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"WhatsApp Daily Bundle 300MB",76,300,1100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp Weekly Bundle 300MB (prod:80 qty:300 amt:1200)" classname="provider-matrix.spec.ts" time="62.029">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp Weekly Bundle 300MB (prod:80 qty:300 amt:1200)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp Weekly Bundle 300MB (prod:80 qty:300 amt:1200) 
+
+    Error: Expected success for WhatsApp Weekly Bundle 300MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-80-300.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-2590-D039-8DF8</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27652982590,"WhatsApp Weekly Bundle 300MB",80,300,1200,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp Monthly Bundle 1.5GB (prod:81 qty:1500 amt:4100)" classname="provider-matrix.spec.ts" time="61.795">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp Monthly Bundle 1.5GB (prod:81 qty:1500 amt:4100)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp Monthly Bundle 1.5GB (prod:81 qty:1500 amt:4100) 
+
+    Error: Expected success for WhatsApp Monthly Bundle 1.5GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-81-1500.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-D076-4C32</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"WhatsApp Monthly Bundle 1.5GB",81,1500,4100,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp 3 Days Bundle 175MB (prod:77 qty:175 amt:700)" classname="provider-matrix.spec.ts" time="61.758">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp 3 Days Bundle 175MB (prod:77 qty:175 amt:700)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp 3 Days Bundle 175MB (prod:77 qty:175 amt:700) 
+
+    Error: Expected success for WhatsApp 3 Days Bundle 175MB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-77-175.xml (text/xml) ──────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-4310-CECF-18F7</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692984310,"WhatsApp 3 Days Bundle 175MB",77,175,700,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Telkom (103) – Matrix › Telkom – WhatsApp Monthly Bundle 1GB (prod:81 qty:1000 amt:3000)" classname="provider-matrix.spec.ts" time="61.85">
+<failure message="provider-matrix.spec.ts:236:7 Telkom – WhatsApp Monthly Bundle 1GB (prod:81 qty:1000 amt:3000)" type="FAILURE">
+<![CDATA[  [api] › provider-matrix.spec.ts:236:7 › Telkom (103) – Matrix › Telkom – WhatsApp Monthly Bundle 1GB (prod:81 qty:1000 amt:3000) 
+
+    Error: Expected success for WhatsApp Monthly Bundle 1GB but got 0 (code=999). Server: (8030) IN failure
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 1
+    Received: 0
+
+      370 |           statusVal,
+      371 |           `Expected success for ${b.description} but got ${statusVal} (code=${statusCodeVal}). Server: ${description}`,
+    > 372 |         ).toBe(1);
+          |           ^
+      373 |       });
+      374 |     }
+      375 |
+        at C:\Users\Lufuno\Videos\emerald-playwright\tests\provider-matrix.spec.ts:372:11
+
+    attachment #1: response-103-81-1000.xml (text/xml) ─────────────────────────────────────────────
+    <?xml version="1.0"?><methodResponse><params><param><value><struct><member><name>Status</name><value><int>0</int></value></member><member><name>StatusCode</name><value><int>999</int></value></member><member><name>Serial</name><value>10057-3907-43B8-1478</value></member><member><name>ProviderReferenc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: summary-103.csv (text/csv) ──────────────────────────────────────────────────────
+    providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+    "Telkom",103,27692983907,"WhatsApp Monthly Bundle 1GB",81,1000,3000,0,999,"(8030) IN failure"
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

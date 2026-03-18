@@ -1,0 +1,2 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"MTN",101,27784553432,"MTN 3 Days Bundle 1.5GB",61,1500,4250,0,907,"(8009) Invalid amount"

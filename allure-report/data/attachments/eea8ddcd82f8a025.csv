@@ -1,0 +1,2 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Telkom",103,27692983907,"StreamingWeekly Bundle 5GB",92,5000,15800,0,999,"(8030) IN failure"

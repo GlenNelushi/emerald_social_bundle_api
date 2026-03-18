@@ -1,0 +1,2 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Telkom",103,27692983907,"Streaming Monthly Bundle 10GB",93,10000,29400,0,999,"(8030) IN failure"

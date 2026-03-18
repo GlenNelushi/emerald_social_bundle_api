@@ -1,0 +1,24 @@
+{
+  "name": "emerald-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "npx playwright install --with-deps",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.6.1",
+    "fast-xml-parser": "^4.3.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "@types/node": "^25.5.0",
+    "allure-playwright": "^3.6.0",
+    "ortoni-report": "^4.0.8",
+    "typescript": "^5.4.0"
+  }
+}

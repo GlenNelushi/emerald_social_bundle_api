@@ -1,0 +1,13 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Cell C",102,27643436178,"TikTok Daily Bundle 250MB",71,250,500,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Daily Bundle  500MB",71,500,900,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Weekly Bundle 100MB",74,100,500,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Weekly Bundle 350MB",74,350,1000,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Weekly Bundle 1GB",74,1000,1900,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Monthly Bundle 500GB",75,500,1900,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Monthly Bundle 1GB",75,1000,2900,1,0,"OK"
+"Cell C",102,27643436178,"TikTok Monthly Bundle 2.5GB",75,2500,4900,1,0,"OK"
+"Cell C",102,27643436178,"Instagram Daily Bundle 250MB",67,250,500,1,0,"OK"
+"Cell C",102,27643436178,"Instagram Daily Bundle 500MB",67,500,900,1,0,"OK"
+"Cell C",102,27643436178,"Instagram Weekly Bundle 100MB",69,100,500,1,0,"OK"
+"Cell C",102,27643436178,"Instagram Weekly Bundle 350MB",69,350,1000,0,999,"(8030) IN failure"

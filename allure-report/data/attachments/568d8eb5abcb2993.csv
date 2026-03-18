@@ -1,0 +1,10 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Cell C",102,27622218828,"Facebook Daily Bundle 250MB",63,250,500,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Daily Bundle 500MB",63,500,900,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Weekly Bundle 100MB",65,100,500,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Weekly Bundle 250MB",65,350,1000,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Weekly Bundle 1GB",65,1000,1900,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Monthly Bundle 500MB",66,500,1900,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Monthly Bundle 1GB",66,1000,2900,1,0,"OK"
+"Cell C",102,27622218828,"Facebook Monthly Bundle 2.5GB",66,2500,4900,1,0,"OK"
+"Cell C",102,27622218828,"YouTube Daily Bundle 250MB",85,250,500,0,999,"(8030) IN failure"

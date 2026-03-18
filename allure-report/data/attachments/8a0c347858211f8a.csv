@@ -1,0 +1,3 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Telkom",103,27692983907,"StreamingDaily Bundle Data 2GB",52,2000,5300,1,0,"OK"
+"Telkom",103,27692983907,"StreamingWeekly Bundle 3GB",92,3000,10500,0,999,"(8030) IN failure"

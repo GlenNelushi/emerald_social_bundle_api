@@ -1,0 +1,9 @@
+providerName,providerCode,msisdn,bundleDescription,productCode,quantity,amount,status,statusCode,responseDescription
+"Telkom",103,27692984310,"Monthly Bundle 1000 SMS",1,1000,23900,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 1500 SMS",1,1500,33900,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 50 SMS",1,50,2500,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 2000 SMS",1,2000,44900,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 200 SMS",1,200,5700,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 500 SMS",1,500,12500,1,0,"OK"
+"Telkom",103,27692984310,"Monthly Bundle 100 SMS",1,100,4000,1,0,"OK"
+"Telkom",103,27692984310,"WhatsApp Daily Bundle 150MB",76,150,600,0,999,"(8030) IN failure"
